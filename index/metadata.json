@@ -1,0 +1,402 @@
+[
+  {
+    "Marque": "MIMAKI",
+    "Catégorie": "MACHINE",
+    "Modèle": "MIMAKI/ATEXCO",
+    "Description": "Sublimation industrielle",
+    "Prix (DH)": 85000,
+    "Quantité": 30
+  },
+  {
+    "Marque": "MONTI ANTONIO",
+    "Catégorie": "MACHINE",
+    "Modèle": "SUBLIMATION",
+    "Description": "Presse à chaud textile",
+    "Prix (DH)": 60000,
+    "Quantité": 20
+  },
+  {
+    "Marque": "ATEXO",
+    "Catégorie": "MACHINE",
+    "Modèle": "SUBLIMATION",
+    "Description": "Solution de transfert thermique",
+    "Prix (DH)": 55000,
+    "Quantité": 31
+  },
+  {
+    "Marque": "CANON",
+    "Catégorie": "MACHINE",
+    "Modèle": "COPIEUR/ENCRES",
+    "Description": "Imprimante professionnelle",
+    "Prix (DH)": 45000,
+    "Quantité": 23
+  },
+  {
+    "Marque": "HP",
+    "Catégorie": "MACHINE",
+    "Modèle": "HEWLETT/PACKARD",
+    "Description": "Copieur multifonction",
+    "Prix (DH)": 38000,
+    "Quantité": 25
+  },
+  {
+    "Marque": "EPSON",
+    "Catégorie": "MACHINE",
+    "Modèle": "EXCEED YOUR VISION",
+    "Description": "Traceur de plans grand format",
+    "Prix (DH)": 48000,
+    "Quantité": 27
+  },
+  {
+    "Marque": "ROCADA",
+    "Catégorie": "TABLE A DESSIN",
+    "Modèle": "TABLEAU DE CONFÉRENCE",
+    "Description": "Table mobile et réglable",
+    "Prix (DH)": 3500,
+    "Quantité": 30
+  },
+  {
+    "Marque": "CANSON",
+    "Catégorie": "FEUILLE",
+    "Modèle": "SUPPORT PAPIER",
+    "Description": "Papier beaux-arts",
+    "Prix (DH)": 200,
+    "Quantité": 100
+  },
+  {
+    "Marque": "ROTRING",
+    "Catégorie": "STYLO",
+    "Modèle": "INSTRUMENTS D'ÉCRITURE",
+    "Description": "Stylo technique pour dessin",
+    "Prix (DH)": 120,
+    "Quantité": 150
+  },
+  {
+    "Marque": "DECAL",
+    "Catégorie": "PAPIER",
+    "Modèle": "PAPIER COLLANT",
+    "Description": "Papier autocollant pour étiquettes",
+    "Prix (DH)": 90,
+    "Quantité": 175
+  },
+  {
+    "Marque": "KODAK",
+    "Catégorie": "PAPIER",
+    "Modèle": "PHOTO/INKJET",
+    "Description": "Papier photo brillant",
+    "Prix (DH)": 110,
+    "Quantité": 190
+  },
+  {
+    "Marque": "EVOLUTION",
+    "Catégorie": "PAPIER",
+    "Modèle": "SUBLIMATION",
+    "Description": "Papier transfert thermique",
+    "Prix (DH)": 130,
+    "Quantité": 160
+  },
+  {
+    "Marque": "MONT BLANC",
+    "Catégorie": "STYLO",
+    "Modèle": "STYLO DE LUXE",
+    "Description": "Stylo haut de gamme",
+    "Prix (DH)": 3000,
+    "Quantité": 44
+  },
+  {
+    "Marque": "STABILO",
+    "Catégorie": "STYLO",
+    "Modèle": "STABILO BOSS",
+    "Description": "Surligneur fluorescent",
+    "Prix (DH)": 25,
+    "Quantité": 200
+  },
+  {
+    "Marque": "Canon",
+    "Catégorie": "Traceur photo",
+    "Modèle": "imagePROGRAF PRO-6100",
+    "Description": "Impression photo 12 couleurs 60 pouces",
+    "Prix (DH)": 89000,
+    "Quantité": 11
+  },
+  {
+    "Marque": "Canon",
+    "Catégorie": "Traceur",
+    "Modèle": "imagePROGRAF TZ-30000",
+    "Description": "Traceur haut débit pour plans CAO",
+    "Prix (DH)": 125000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Canon",
+    "Catégorie": "Traceur",
+    "Modèle": "PRO-4100",
+    "Description": "Traceur photo grand format 44 pouces",
+    "Prix (DH)": 72000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "HP",
+    "Catégorie": "Traceur",
+    "Modèle": "DesignJet Z9+",
+    "Description": "Traceur photo 9 couleurs 44 pouces",
+    "Prix (DH)": 67000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "HP",
+    "Catégorie": "Traceur Latex",
+    "Modèle": "Latex 700W",
+    "Description": "Impression blanc sur support souple",
+    "Prix (DH)": 165000,
+    "Quantité": 8
+  },
+  {
+    "Marque": "HP",
+    "Catégorie": "Traceur",
+    "Modèle": "DesignJet Z6 Pro",
+    "Description": "Traceur haute précision pour SIG/CAO",
+    "Prix (DH)": 84000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "HP",
+    "Catégorie": "Traceur",
+    "Modèle": "Latex 800",
+    "Description": "Impression éco-responsable sur vinyle/textile",
+    "Prix (DH)": 198000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Epson",
+    "Catégorie": "Traceur photo",
+    "Modèle": "SureColor SC-P20000",
+    "Description": "Traceur 64 pouces pour photo pro",
+    "Prix (DH)": 130000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Epson",
+    "Catégorie": "Traceur sublimation",
+    "Modèle": "SureColor SC-F9400H",
+    "Description": "Sublimation textile 64 pouces",
+    "Prix (DH)": 220000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Epson",
+    "Catégorie": "Traceur",
+    "Modèle": "SureColor SC-S80600",
+    "Description": "Traceur éco-solvant 10 couleurs",
+    "Prix (DH)": 185000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Roland",
+    "Catégorie": "Traceur",
+    "Modèle": "VG3-640",
+    "Description": "Traceur/découpeur éco-solvant 64 pouces",
+    "Prix (DH)": 230000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Roland",
+    "Catégorie": "Imprimante UV",
+    "Modèle": "LEF2-300",
+    "Description": "Impression UV objets à plat A3+",
+    "Prix (DH)": 165000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Roland",
+    "Catégorie": "Imprimante textile",
+    "Modèle": "Texart XT-640",
+    "Description": "Impression directe textile 64 pouces",
+    "Prix (DH)": 148000,
+    "Quantité": 9
+  },
+  {
+    "Marque": "Mimaki",
+    "Catégorie": "Imprimante UV",
+    "Modèle": "UJF-7151 plus II",
+    "Description": "Impression directe sur objets 710x510 mm",
+    "Prix (DH)": 235000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Mimaki",
+    "Catégorie": "Traceur",
+    "Modèle": "JV330-160",
+    "Description": "Traceur éco-solvant haute vitesse",
+    "Prix (DH)": 162000,
+    "Quantité": 11
+  },
+  {
+    "Marque": "Mimaki",
+    "Catégorie": "Imprimante UV",
+    "Modèle": "JFX200-2513",
+    "Description": "Impression UV à plat 2500x1300 mm",
+    "Prix (DH)": 420000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Mimaki",
+    "Catégorie": "Imprimante textile",
+    "Modèle": "TS330-1600",
+    "Description": "Sublimation textile industrielle",
+    "Prix (DH)": 205000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Ricoh",
+    "Catégorie": "Presse numérique",
+    "Modèle": "Pro C7200sx",
+    "Description": "Production couleur avec 5e couleur spéciale",
+    "Prix (DH)": 650000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Ricoh",
+    "Catégorie": "Presse couleur",
+    "Modèle": "Pro C5300s",
+    "Description": "Impression A3+ haut volume",
+    "Prix (DH)": 270000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Ricoh",
+    "Catégorie": "Imprimante UV",
+    "Modèle": "Pro TF6250",
+    "Description": "Impression à plat UV industrielle",
+    "Prix (DH)": 750000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Xerox",
+    "Catégorie": "Presse numérique",
+    "Modèle": "Versant 280",
+    "Description": "Production couleur avec finition intégrée",
+    "Prix (DH)": 630000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Xerox",
+    "Catégorie": "Presse",
+    "Modèle": "Iridesse Production Press",
+    "Description": "Presse numérique 6 couleurs",
+    "Prix (DH)": 950000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Konica Minolta",
+    "Catégorie": "Presse numérique",
+    "Modèle": "AccurioPress C4080",
+    "Description": "Production numérique couleur A3+",
+    "Prix (DH)": 540000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Konica Minolta",
+    "Catégorie": "Imprimante pro",
+    "Modèle": "AccurioWide 160",
+    "Description": "Impression grand format UV",
+    "Prix (DH)": 385000,
+    "Quantité": 11
+  },
+  {
+    "Marque": "Durst",
+    "Catégorie": "Imprimante UV",
+    "Modèle": "P5 210",
+    "Description": "Système hybride UV LED",
+    "Prix (DH)": 1150000,
+    "Quantité": 9
+  },
+  {
+    "Marque": "Mutoh",
+    "Catégorie": "Traceur",
+    "Modèle": "ValueJet 1638UR",
+    "Description": "Traceur UV LED 64 pouces",
+    "Prix (DH)": 145000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Mutoh",
+    "Catégorie": "Traceur",
+    "Modèle": "XpertJet 1641SR Pro",
+    "Description": "Traceur éco-solvant pour signalétique",
+    "Prix (DH)": 127000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Agfa",
+    "Catégorie": "Presse UV",
+    "Modèle": "Anapurna H2500i LED",
+    "Description": "Impression hybride UV LED 2.5m",
+    "Prix (DH)": 880000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Canon",
+    "Catégorie": "Traceur à plat",
+    "Modèle": "Arizona 135 GT",
+    "Description": "Impression UV sur support rigide",
+    "Prix (DH)": 560000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Brother",
+    "Catégorie": "Imprimante textile",
+    "Modèle": "GTXpro",
+    "Description": "Impression directe sur vêtements",
+    "Prix (DH)": 198000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Epson",
+    "Catégorie": "Imprimante textile",
+    "Modèle": "SureColor SC-F3000",
+    "Description": "DTG industrielle pour t-shirts",
+    "Prix (DH)": 245000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "HP",
+    "Catégorie": "Traceur industriel",
+    "Modèle": "Stitch S1000",
+    "Description": "Impression textile par sublimation",
+    "Prix (DH)": 770000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Roland",
+    "Catégorie": "Imprimante résine",
+    "Modèle": "AP-640",
+    "Description": "Impression à base de résine écologique",
+    "Prix (DH)": 138000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Mimaki",
+    "Catégorie": "Découpe laser",
+    "Modèle": "CFL-605RT",
+    "Description": "Système découpe et rainage compact",
+    "Prix (DH)": 158000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Summa",
+    "Catégorie": "Plotter",
+    "Modèle": "F1612",
+    "Description": "Découpe numérique à plat modulaire",
+    "Prix (DH)": 290000,
+    "Quantité": 10
+  },
+  {
+    "Marque": "Graphtec",
+    "Catégorie": "Plotter",
+    "Modèle": "FC9000-160",
+    "Description": "Découpe vinyle pro 160 cm",
+    "Prix (DH)": 46500,
+    "Quantité": 15
+  }
+]
